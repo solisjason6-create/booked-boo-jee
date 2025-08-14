@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --pink: #e9a4b1;
+  --pink-2: #f3c6cf;
+  --rose: #b36a5e;
+  --cream: #fff6ef;
+  --paper: #fff9f5;
+  --ink: #2b2b2b;
+}
+html, body { height: 100%; }
+body { @apply bg-gradient-to-b from-[var(--cream)] to-white text-[var(--ink)] antialiased; }
+.container { @apply max-w-5xl mx-auto px-5; }
+.card { @apply bg-[var(--paper)] border border-[#f0e4de] rounded-2xl shadow; }
+.btn { @apply inline-flex items-center gap-2 rounded-full font-semibold border border-[#efdcd4] bg-white px-4 py-3; }
+.btn-primary { @apply bg-[var(--pink)] text-white border-transparent; }
+.h2 { @apply text-3xl font-semibold text-[var(--rose)] mb-4 font-['Playfair_Display']; }
+.h1 { @apply text-5xl font-extrabold text-[var(--rose)] mb-3 font-['Playfair_Display']; }
+.pill { @apply inline-flex rounded-full border border-[#efdcd4] bg-white px-3 py-2 text-sm font-semibold text-[#6b5c57] mr-2 mb-2; }
